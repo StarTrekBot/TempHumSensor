@@ -1,0 +1,35 @@
+#######################################
+# Syntax Coloring Map For TempHumSensor
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+TempHumSensor	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+setChannel	KEYWORD2
+setId	KEYWORD2
+setBatteryStatus	KEYWORD2
+setButtonStatus	KEYWORD2
+setTemperature	KEYWORD2
+setHumidity	KEYWORD2
+buildAndSendPacket	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+GT_WT_02	LITERAL1
+PROLOGUE_TH9	LITERAL1
+PROLOGUE_TH5	LITERAL1
+MAX_CHANNEL_GT_WT_02	LITERAL1
+MAX_CHANNEL_PROLOGUE	LITERAL1
+MIN_TEMP_CELSIUS	LITERAL1
+MAX_TEMP_CELSIUS	LITERAL1
+MIN_HUMIDITY_PERCENT	LITERAL1
+MAX_HUMIDITY_PERCENT	LITERAL1
